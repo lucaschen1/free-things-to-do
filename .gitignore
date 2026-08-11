@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
