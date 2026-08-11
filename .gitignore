@@ -27,3 +27,6 @@ venv/
 .env.local
 .env.*
 !.env.example
+
+# OpenStreetMap extracts
+data/osm/*.osm.pbf
