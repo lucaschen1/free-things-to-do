@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Piedmont Park",
+    "slug": "piedmont-park",
+    "description": "Large public park in Midtown Atlanta with walking paths, lawns, lake views, sports facilities, and skyline views.",
+    "category": "PARK",
+    "latitude": 33.7851,
+    "longitude": -84.3738,
+    "address": "1320 Monroe Dr NE, Atlanta, GA",
+    "neighborhood": "Midtown",
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Centennial Olympic Park",
+    "slug": "centennial-olympic-park",
+    "description": "Downtown public park created for the 1996 Olympic Games.",
+    "category": "PARK",
+    "latitude": 33.7603,
+    "longitude": -84.3935,
+    "address": "265 Park Ave W NW, Atlanta, GA",
+    "neighborhood": "Downtown",
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Grant Park",
+    "slug": "grant-park",
+    "description": "Historic public park in southeast Atlanta with walking areas, large lawns, and recreation facilities.",
+    "category": "PARK",
+    "latitude": 33.7351,
+    "longitude": -84.3712,
+    "neighborhood": "Grant Park",
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Historic Fourth Ward Park",
+    "slug": "historic-fourth-ward-park",
+    "description": "Urban park featuring walking paths, green space, a pond, and nearby BeltLine access.",
+    "category": "PARK",
+    "latitude": 33.7690,
+    "longitude": -84.3655,
+    "neighborhood": "Old Fourth Ward",
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Westside Park",
+    "slug": "westside-park",
+    "description": "Large public park built around the Bellwood Quarry with trails, overlooks, and extensive green space.",
+    "category": "PARK",
+    "latitude": 33.7816,
+    "longitude": -84.4344,
+    "neighborhood": "West Atlanta",
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Freedom Park",
+    "slug": "freedom-park",
+    "description": "Linear public park connecting several east Atlanta neighborhoods with walking and cycling paths.",
+    "category": "PARK",
+    "latitude": 33.7698,
+    "longitude": -84.3474,
+    "is_free": true,
+    "free_details": "General park access is free.",
+    "source_name": "Manual seed"
+  },
+  {
+    "name": "Atlanta BeltLine Eastside Trail",
+    "slug": "atlanta-beltline-eastside-trail",
+    "description": "Popular walking and biking trail connecting Midtown, Old Fourth Ward, Inman Park, and surrounding neighborhoods.",
+    "category": "TRAIL",
+    "latitude": 33.7682,
+    "longitude": -84.3657,
+    "is_free": true,
+    "free_details": "Public trail access is free.",
+    "source_name": "Manual seed"
+  }
+]
